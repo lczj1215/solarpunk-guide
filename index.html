@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solarpunk Guide - Complete Beginner's Walkthrough, Tips & Tricks</title>
+    <meta name="description" content="The ultimate Solarpunk guide for beginners. Learn base building, farming, resources, power automation, airship exploration, and multiplayer co-op tips.">
+    <meta name="keywords" content="Solarpunk guide, Solarpunk tips, Solarpunk beginner guide, Solarpunk base building, Solarpunk farming, Solarpunk resources, Solarpunk airship">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="canonical" href="https://solarpunkguide.com/">
+    <style>
+        html { scroll-behavior: smooth; }
+        .toc-link.active { color: #059669; font-weight: 600; }
+        .section-card { transition: transform 0.2s; }
+        .section-card:hover { transform: translateY(-2px); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold text-emerald-600 flex items-center gap-2">
+                <span>☀️</span> Solarpunk Guide
+            </a>
+            <div class="hidden md:flex gap-6 text-sm font-medium">
+                <a href="#beginner" class="hover:text-emerald-600 transition">Beginner</a>
+                <a href="#base" class="hover:text-emerald-600 transition">Base Building</a>
+                <a href="#farming" class="hover:text-emerald-600 transition">Farming</a>
+                <a href="#resources" class="hover:text-emerald-600 transition">Resources</a>
+                <a href="#power" class="hover:text-emerald-600 transition">Power</a>
+                <a href="#airship" class="hover:text-emerald-600 transition">Airship</a>
+                <a href="#faq" class="hover:text-emerald-600 transition">FAQ</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden p-2 text-slate-600">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden px-4 pb-4 space-y-2 text-sm">
+            <a href="#beginner" class="block py-2 hover:text-emerald-600">Beginner</a>
+            <a href="#base" class="block py-2 hover:text-emerald-600">Base Building</a>
+            <a href="#farming" class="block py-2 hover:text-emerald-600">Farming</a>
+            <a href="#resources" class="block py-2 hover:text-emerald-600">Resources</a>
+            <a href="#power" class="block py-2 hover:text-emerald-600">Power</a>
+            <a href="#airship" class="block py-2 hover:text-emerald-600">Airship</a>
+            <a href="#faq" class="block py-2 hover:text-emerald-600">FAQ</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-gradient-to-br from-emerald-50 to-sky-50 py-16 md:py-24">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-slate-900 mb-6 leading-tight">
+                The Complete <span class="text-emerald-600">Solarpunk</span> Guide
+            </h1>
+            <p class="text-lg md:text-xl text-slate-600 mb-8 max-w-2xl mx-auto">
+                Master sky-island survival with our beginner-friendly walkthrough. Build your base, farm efficiently, automate resources, and explore the world by airship.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#beginner" class="bg-emerald-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-emerald-700 transition shadow-lg">
+                    Start Your Journey
+                </a>
+                <a href="#first-day" class="bg-white text-emerald-700 border-2 border-emerald-600 px-8 py-3 rounded-full font-semibold hover:bg-emerald-50 transition">
+                    First-Day Checklist
+                </a>
+            </div>
+            <p class="mt-6 text-sm text-slate-500">Last updated: June 2026 | For Solarpunk v1.0 on PC/Steam</p>
+        </div>
+    </header>
+
+    <div class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-4 gap-8">
+        <!-- Table of Contents -->
+        <aside class="hidden md:block md:col-span-1">
+            <div class="sticky top-24 bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <h3 class="font-bold text-slate-900 mb-4">Quick Navigation</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#beginner" class="toc-link block py-1 hover:text-emerald-600">Beginner's Guide</a></li>
+                    <li><a href="#first-day" class="toc-link block py-1 hover:text-emerald-600">First Day Checklist</a></li>
+                    <li><a href="#base" class="toc-link block py-1 hover:text-emerald-600">Base Building</a></li>
+                    <li><a href="#farming" class="toc-link block py-1 hover:text-emerald-600">Farming & Food</a></li>
+                    <li><a href="#resources" class="toc-link block py-1 hover:text-emerald-600">Resource Locations</a></li>
+                    <li><a href="#power" class="toc-link block py-1 hover:text-emerald-600">Power & Automation</a></li>
+                    <li><a href="#airship" class="toc-link block py-1 hover:text-emerald-600">Airship & Exploration</a></li>
+                    <li><a href="#multiplayer" class="toc-link block py-1 hover:text-emerald-600">Multiplayer Co-op</a></li>
+                    <li><a href="#faq" class="toc-link block py-1 hover:text-emerald-600">FAQ</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="md:col-span-3 space-y-12">
+            <!-- Beginner Guide -->
+            <section id="beginner" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 section-card">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4 flex items-center gap-3">
+                    <span class="text-2xl">🌱</span> Beginner's Guide
+                </h2>
+                <p class="text-slate-600 mb-6 leading-relaxed">
+                    <strong>Solarpunk</strong> is a cozy open-world survival crafting game set on floating sky islands. Released on June 8, 2026, it combines peaceful exploration with base building, farming, renewable energy, and airship travel. Up to four players can team up in online co-op (same-platform only at launch).
+                </p>
+                <div class="grid sm:grid-cols-2 gap-4 mb-6">
+                    <div class="bg-emerald-50 rounded-lg p-4">
+                        <h4 class="font-semibold text-emerald-800 mb-2">Core Activities</h4>
+                        <ul class="text-sm text-emerald-700 space-y-1">
+                            <li>• Gather wood, stone, and fiber</li>
+                            <li>• Build and expand your base</li>
+                            <li>• Farm crops and raise animals</li>
+                            <li>• Generate renewable power</li>
+                            <li>• Explore islands by airship</li>
+                        </ul>
+                    </div>
+                    <div class="bg-sky-50 rounded-lg p-4">
+                        <h4 class="font-semibold text-sky-800 mb-2">Difficulty Tips</h4>
+                        <ul class="text-sm text-sky-700 space-y-1">
+                            <li>• Soft difficulty removes hunger/thirst pressure</li>
+                            <li>• Standard difficulty is recommended for survival fans</li>
+                            <li>• You can change difficulty mid-game</li>
+                            <li>• Save often at sleeping spots</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- First Day Checklist -->
+            <section id="first-day" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 section-card">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4 flex items-center gap-3">
+                    <span class="text-2xl">✅</span> First Day Checklist
+                </h2>
+                <p class="text-slate-600 mb-6">Your first day sets the foundation for everything. Follow this order to avoid common early-game traps.</p>
+                <ol class="space-y-4">
+                    <li class="flex gap-4">
+                        <span class="flex-shrink-0 w-8 h-8 bg-emerald-600 text-white rounded-full flex items-center justify-center font-bold">1</span>
+                        <div>
+                            <h4 class="font-semibold text-slate-900">Follow the Tutorial</h4>
+                            <p class="text-slate-600 text-sm">Complete the starting tasks to learn movement, crafting, and building basics.</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-4">
+                        <span class="flex-shrink-0 w-8 h-8 bg-emerald-600 text-white rounded-full flex items-center justify-center font-bold">2</span>
+                        <div>
+                            <h4 class="font-semibold text-slate-900">Gather Essential Resources</h4>
+                            <p class="text-slate-600 text-sm">Collect wood, sticks, stones, cotton, and raspberries. Look for a loot chest on the central island for a head start.</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-4">
+                        <span class="flex-shrink-0 w-8 h-8 bg-emerald-600 text-white rounded-full flex items-center justify-center font-bold">3</span>
+                        <div>
+                            <h4 class="font-semibold text-slate-900">Craft Stone Tools</h4>
+                            <p class="text-slate-600 text-sm">Make a Stone Axe, Pickaxe, and Hoe. <strong>Important:</strong> Stone tools can mine every ore. Don't waste iron on tools early on.</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-4">
+                        <span class="flex-shrink-0 w-8 h-8 bg-emerald-600 text-white rounded-full flex items-center justify-center font-bold">4</span>
+                        <div>
+                            <h4 class="font-semibold text-slate-900">Build a Crafting Table & Rain Collectors</h4>
+                            <p class="text-slate-600 text-sm">Build at least 3 rain collectors. They fill simultaneously during rain and provide several days of drinking water.</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-4">
+                        <span class="flex-shrink-0 w-8 h-8 bg-emerald-600 text-white rounded-full flex items-center justify-center font-bold">5</span>
+                        <div>
+                            <h4 class="font-semibold text-slate-900">Start Farming on Day 1</h4>
+                            <p class="text-slate-600 text-sm">Plant berries, cotton, and watermelons before the first rainfall for free irrigation.</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-4">
+                        <span class="flex-shrink-0 w-8 h-8 bg-emerald-600 text-white rounded-full flex items-center justify-center font-bold">6</span>
+                        <div>
+                            <h4 class="font-semibold text-slate-900">Craft the Survival Guide</h4>
+                            <p class="text-slate-600 text-sm">This in-game book explains farming, building, stairs, and other core mechanics.</p>
+                        </div>
+                    </li>
+                </ol>
+            </section>
+
+            <!-- Base Building -->
+            <section id="base" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 section-card">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4 flex items-center gap-3">
+                    <span class="text-2xl">🏠</span> Base Building Tips
+                </h2>
+                <p class="text-slate-600 mb-6">A well-planned base saves hours of walking and makes automation much easier later. Here are the key principles.</p>
+                <div class="grid sm:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-semibold text-slate-900 mb-2">Location</h4>
+                        <ul class="text-slate-600 text-sm space-y-2">
+                            <li>• Build near water to reduce farming travel time</li>
+                            <li>• Choose flat ground for easier building layouts</li>
+                            <li>• Keep room for future expansion</li>
+                            <li>• Place chests in a central storage room</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-slate-900 mb-2">Layout</h4>
+                        <ul class="text-slate-600 text-sm space-y-2">
+                            <li>• Design around a single unified power grid</li>
+                            <li>• Group farms together near sprinklers</li>
+                            <li>• Leave paths between buildings</li>
+                            <li>• Use stairs to access elevated terrain</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="mt-6 bg-amber-50 border-l-4 border-amber-400 p-4 rounded-r-lg">
+                    <p class="text-amber-800 text-sm"><strong>Pro Tip:</strong> Don't build permanent structures immediately. Use the first few days to understand your island's resource layout before committing to a large base.</p>
+                </div>
+            </section>
+
+            <!-- Farming -->
+            <section id="farming" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 section-card">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4 flex items-center gap-3">
+                    <span class="text-2xl">🌾</span> Farming & Food Guide
+                </h2>
+                <p class="text-slate-600 mb-6">Farming is your long-term food and material source. Some crops are for eating, while others unlock progression gates.</p>
+
+                <h3 class="text-xl font-semibold text-slate-900 mb-3">Early Crops</h3>
+                <div class="overflow-x-auto mb-6">
+                    <table class="w-full text-sm text-left">
+                        <thead class="bg-slate-100 text-slate-700">
+                            <tr>
+                                <th class="p-3 rounded-tl-lg">Crop</th>
+                                <th class="p-3">Use</th>
+                                <th class="p-3 rounded-tr-lg">Priority</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100">
+                            <tr><td class="p-3 font-medium">Berries</td><td class="p-3 text-slate-600">Early food source</td><td class="p-3"><span class="bg-green-100 text-green-700 px-2 py-1 rounded text-xs">High</span></td></tr>
+                            <tr><td class="p-3 font-medium">Watermelon</td><td class="p-3 text-slate-600">Food and water</td><td class="p-3"><span class="bg-green-100 text-green-700 px-2 py-1 rounded text-xs">High</span></td></tr>
+                            <tr><td class="p-3 font-medium">Cotton</td><td class="p-3 text-slate-600">Cloth and fuel</td><td class="p-3"><span class="bg-green-100 text-green-700 px-2 py-1 rounded text-xs">High</span></td></tr>
+                            <tr><td class="p-3 font-medium">Wheat</td><td class="p-3 text-slate-600">Unlocks Animal Basics, Traderbot, Bread</td><td class="p-3"><span class="bg-amber-100 text-amber-700 px-2 py-1 rounded text-xs">Progression</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3 class="text-xl font-semibold text-slate-900 mb-3">Animal Farming</h3>
+                <ul class="text-slate-600 space-y-2 mb-4">
+                    <li>• Animals need <strong>food, water, and shelter</strong> — missing any stops production</li>
+                    <li>• Save your first <strong>6 eggs</strong> for the next airship upgrade</li>
+                    <li>• Pigs dig up truffles, chickens lay eggs, sheep provide wool</li>
+                    <li>• No slaughter mechanics — animals are for resources only</li>
+                </ul>
+
+                <div class="bg-emerald-50 border-l-4 border-emerald-400 p-4 rounded-r-lg">
+                    <p class="text-emerald-800 text-sm"><strong>Remember:</strong> Grow for progression first, eat for comfort second. Wheat is needed for multiple unlocks, so don't consume it all.</p>
+                </div>
+            </section>
+
+            <!-- Resources -->
+            <section id="resources" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 section-card">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4 flex items-center gap-3">
+                    <span class="text-2xl">⛏️</span> Resource Locations & Mining
+                </h2>
+                <p class="text-slate-600 mb-6">Understanding renewable vs. finite resources prevents you from accidentally destroying your island's supply.</p>
+
+                <div class="grid sm:grid-cols-2 gap-6 mb-6">
+                    <div class="bg-red-50 rounded-lg p-4">
+                        <h4 class="font-semibold text-red-800 mb-2">Ore Nodes (Finite)</h4>
+                        <p class="text-sm text-red-700">These are destroyed when mined. Avoid breaking them unless immediately necessary. Use these only in early emergencies.</p>
+                    </div>
+                    <div class="bg-green-50 rounded-lg p-4">
+                        <h4 class="font-semibold text-green-800 mb-2">Ore Veins (Renewable)</h4>
+                        <p class="text-sm text-green-700">Can be mined infinitely. Set up automated drills on these for long-term production.</p>
+                    </div>
+                </div>
+
+                <h3 class="text-xl font-semibold text-slate-900 mb-3">Key Resources</h3>
+                <ul class="text-slate-600 space-y-2">
+                    <li><strong>Copper:</strong> Needed for the first airship range upgrade (32 copper)</li>
+                    <li><strong>Silicon:</strong> Used in electronics and solar panels</li>
+                    <li><strong>Cobalt:</strong> Mid-to-late game crafting material</li>
+                    <li><strong>Iron:</strong> Save for furnaces, machinery, and progression items — not tools</li>
+                    <li><strong>Beehives:</strong> Produce beeswax for highly efficient fuel</li>
+                </ul>
+            </section>
+
+            <!-- Power & Automation -->
+            <section id="power" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 section-card">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4 flex items-center gap-3">
+                    <span class="text-2xl">⚡</span> Power & Automation
+                </h2>
+                <p class="text-slate-600 mb-6">Automation is where Solarpunk really shines. Build a unified power grid and let machines do the repetitive work.</p>
+
+                <h3 class="text-xl font-semibold text-slate-900 mb-3">Power Generation</h3>
+                <div class="overflow-x-auto mb-6">
+                    <table class="w-full text-sm text-left">
+                        <thead class="bg-slate-100 text-slate-700">
+                            <tr>
+                                <th class="p-3 rounded-tl-lg">Generator</th>
+                                <th class="p-3">Output</th>
+                                <th class="p-3 rounded-tr-lg">Notes</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100">
+                            <tr><td class="p-3 font-medium">Solar Panel</td><td class="p-3 text-slate-600">70W</td><td class="p-3 text-slate-600">Only works during the day; pair with batteries</td></tr>
+                            <tr><td class="p-3 font-medium">Windmill</td><td class="p-3 text-slate-600">210W</td><td class="p-3 text-slate-600">Reliable but placement-dependent</td></tr>
+                            <tr><td class="p-3 font-medium">Basic Generator</td><td class="p-3 text-slate-600">120W</td><td class="p-3 text-slate-600">Burns wood or wax briquettes</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3 class="text-xl font-semibold text-slate-900 mb-3">Common Power Draw</h3>
+                <ul class="text-slate-600 space-y-2 mb-4">
+                    <li>• Drill: 120W</li>
+                    <li>• Sprinkler: 40W (covers 2×4 = 8 plots)</li>
+                    <li>• Transport Drone: 300W</li>
+                </ul>
+
+                <div class="bg-blue-50 border-l-4 border-blue-400 p-4 rounded-r-lg mb-4">
+                    <p class="text-blue-800 text-sm"><strong>Recommended Drill Setup:</strong> 3 solar panels + 1 battery + 1 drill. This covers daytime power and stores enough for nighttime operation.</p>
+                </div>
+
+                <h3 class="text-xl font-semibold text-slate-900 mb-3">Fuel Efficiency</h3>
+                <p class="text-slate-600 text-sm">Wax briquettes made from <strong>beeswax + cotton fiber</strong> are about 4× more fuel-efficient than wood. Generators have fuel caps — overfilling wastes fuel.</p>
+            </section>
+
+            <!-- Airship -->
+            <section id="airship" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 section-card">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4 flex items-center gap-3">
+                    <span class="text-2xl">🚀</span> Airship & Exploration
+                </h2>
+                <p class="text-slate-600 mb-6">The airship unlocks the wider world. Build it as soon as you can, but be careful — airships keep momentum after acceleration.</p>
+
+                <h3 class="text-xl font-semibold text-slate-900 mb-3">Unlocking the Airship</h3>
+                <ol class="list-decimal list-inside text-slate-600 space-y-2 mb-6">
+                    <li>Build an <strong>Airship Dock</strong></li>
+                    <li>Craft your first airship</li>
+                    <li>Complete deliveries for the robot on the central floating island</li>
+                    <li>Earn blueprints and rewards to upgrade range</li>
+                </ol>
+
+                <h3 class="text-xl font-semibold text-slate-900 mb-3">Airship Upgrades</h3>
+                <ul class="text-slate-600 space-y-2 mb-4">
+                    <li>• <strong>First range upgrade:</strong> Requires 32 Copper</li>
+                    <li>• After the first upgrade, fly to the <strong>east and west islands in the second ring</strong></li>
+                    <li>• These islands contain <strong>Wheat</strong> and other progression seeds</li>
+                    <li>• Save Wheat for Animal Basics (5), Traderbot (10), and Bread (30)</li>
+                </ul>
+
+                <div class="bg-rose-50 border-l-4 border-rose-400 p-4 rounded-r-lg">
+                    <p class="text-rose-800 text-sm"><strong>Warning:</strong> Airships keep momentum after accelerating. Brake carefully when approaching docks to avoid fatal crashes.</p>
+                </div>
+            </section>
+
+            <!-- Multiplayer -->
+            <section id="multiplayer" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 section-card">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4 flex items-center gap-3">
+                    <span class="text-2xl">👥</span> Multiplayer Co-op Guide
+                </h2>
+                <p class="text-slate-600 mb-6">Solarpunk supports up to 4-player online co-op. Here's what you need to know before inviting friends.</p>
+                <ul class="text-slate-600 space-y-2">
+                    <li>• Co-op is <strong>online only</strong> (no local split-screen)</li>
+                    <li>• Cross-platform play is <strong>not available at launch</strong></li>
+                    <li>• All players must be on the same platform (Steam, PS5, Xbox, Switch 2)</li>
+                    <li>• Share resource-gathering tasks to progress faster</li>
+                    <li>• One player can focus on farming while another explores</li>
+                    <li>• Coordinate base layout to avoid building conflicts</li>
+                </ul>
+            </section>
+
+            <!-- FAQ -->
+            <section id="faq" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 section-card">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4 flex items-center gap-3">
+                    <span class="text-2xl">❓</span> Frequently Asked Questions
+                </h2>
+                <div class="space-y-4">
+                    <details class="group border border-slate-200 rounded-lg">
+                        <summary class="cursor-pointer p-4 font-medium text-slate-900 flex justify-between items-center hover:bg-slate-50">
+                            How do I save the game?
+                            <span class="text-emerald-600 group-open:rotate-180 transition">▼</span>
+                        </summary>
+                        <p class="p-4 pt-0 text-slate-600 text-sm">You save by sleeping in a bed or sleeping bag. The game does not have a manual save-at-any-time feature.</p>
+                    </details>
+                    <details class="group border border-slate-200 rounded-lg">
+                        <summary class="cursor-pointer p-4 font-medium text-slate-900 flex justify-between items-center hover:bg-slate-50">
+                            What difficulty should I choose?
+                            <span class="text-emerald-600 group-open:rotate-180 transition">▼</span>
+                        </summary>
+                        <p class="p-4 pt-0 text-slate-600 text-sm">Choose Soft if you want a relaxed building/exploration experience. Choose Standard for classic survival with hunger and thirst management.</p>
+                    </details>
+                    <details class="group border border-slate-200 rounded-lg">
+                        <summary class="cursor-pointer p-4 font-medium text-slate-900 flex justify-between items-center hover:bg-slate-50">
+                            Why aren't my animals producing resources?
+                            <span class="text-emerald-600 group-open:rotate-180 transition">▼</span>
+                        </summary>
+                        <p class="p-4 pt-0 text-slate-600 text-sm">Animals need food, water, and shelter. Check that all three requirements are met. Also make sure they have space and are not overcrowded.</p>
+                    </details>
+                    <details class="group border border-slate-200 rounded-lg">
+                        <summary class="cursor-pointer p-4 font-medium text-slate-900 flex justify-between items-center hover:bg-slate-50">
+                            Should I make iron tools?
+                            <span class="text-emerald-600 group-open:rotate-180 transition">▼</span>
+                        </summary>
+                        <p class="p-4 pt-0 text-slate-600 text-sm">No — at least not early. Stone tools can mine every ore in the game. Save your iron for furnaces, machinery, and progression items.</p>
+                    </details>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-300 py-12">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-4">Solarpunk Guide</h4>
+                    <p class="text-sm text-slate-400">A fan-made guide to help players survive and thrive in the floating world of Solarpunk.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#beginner" class="hover:text-white transition">Beginner Guide</a></li>
+                        <li><a href="#farming" class="hover:text-white transition">Farming</a></li>
+                        <li><a href="#power" class="hover:text-white transition">Power & Automation</a></li>
+                        <li><a href="#airship" class="hover:text-white transition">Airship</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-4">Disclaimer</h4>
+                    <p class="text-sm text-slate-400">This is an unofficial fan site. Solarpunk is a trademark of its respective owners. Guide content is based on community knowledge and personal gameplay.</p>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 mt-8 pt-8 text-center text-sm text-slate-500">
+                <p>&copy; 2026 Solarpunk Guide. Built with AI assistance.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Active TOC highlighting
+        const sections = document.querySelectorAll('section[id]');
+        const tocLinks = document.querySelectorAll('.toc-link');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                if (scrollY >= sectionTop) current = section.getAttribute('id');
+            });
+            tocLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) link.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
