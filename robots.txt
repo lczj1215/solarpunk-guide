@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lczj1215.github.io/solarpunk-guide/sitemap.xml
