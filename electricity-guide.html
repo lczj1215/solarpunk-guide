@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solarpunk Electricity & Power Grid Guide | Complete Setup 2026</title>
+    <meta name="description" content="Complete Solarpunk electricity guide: generators, batteries, power grids, automation, sprinklers, drills, and transport drones. Build an efficient power system.">
+    <meta name="keywords" content="Solarpunk electricity guide, Solarpunk power grid, Solarpunk automation, Solarpunk generator, Solarpunk battery">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="canonical" href="https://lczj1215.github.io/solarpunk-guide/electricity-guide.html">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+            <a href="index.html" class="text-xl font-bold text-emerald-600 flex items-center gap-2">
+                <span>☀️</span> Solarpunk Guide
+            </a>
+            <div class="hidden md:flex gap-6 text-sm font-medium">
+                <a href="index.html" class="hover:text-emerald-600 transition">Home</a>
+                <a href="bug-fixes.html" class="hover:text-emerald-600 transition">Bug Fixes</a>
+                <a href="worth-it.html" class="hover:text-emerald-600 transition">Worth It?</a>
+                <a href="electricity-guide.html" class="text-emerald-600">Electricity</a>
+                <a href="vs-dinkum.html" class="hover:text-emerald-600 transition">Vs Dinkum</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-gradient-to-br from-yellow-50 to-amber-50 py-12 md:py-20">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h1 class="text-3xl md:text-5xl font-extrabold text-slate-900 mb-4">
+                Solarpunk <span class="text-amber-600">Electricity</span> & Power Guide
+            </h1>
+            <p class="text-lg text-slate-600 mb-6">
+                Everything you need to build a reliable power grid, automate farming, and keep your base running day and night.
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 py-12 space-y-8">
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Power Generators Compared</h2>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm text-left">
+                    <thead class="bg-slate-100 text-slate-700">
+                        <tr>
+                            <th class="p-3 rounded-tl-lg">Generator</th>
+                            <th class="p-3">Output</th>
+                            <th class="p-3">Fuel / Condition</th>
+                            <th class="p-3 rounded-tr-lg">Best For</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100">
+                        <tr>
+                            <td class="p-3 font-medium">Solar Panel</td>
+                            <td class="p-3 text-slate-600">70W</td>
+                            <td class="p-3 text-slate-600">Daytime only</td>
+                            <td class="p-3 text-slate-600">Small bases, daytime farming</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-medium">Windmill</td>
+                            <td class="p-3 text-slate-600">210W</td>
+                            <td class="p-3 text-slate-600">Wind-dependent</td>
+                            <td class="p-3 text-slate-600">Mid-game reliable power</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-medium">Basic Generator</td>
+                            <td class="p-3 text-slate-600">120W</td>
+                            <td class="p-3 text-slate-600">Wood or wax briquettes</td>
+                            <td class="p-3 text-slate-600">Early game, backup power</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Power Consumption Reference</h2>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm text-left">
+                    <thead class="bg-slate-100 text-slate-700">
+                        <tr>
+                            <th class="p-3 rounded-tl-lg">Machine</th>
+                            <th class="p-3">Power Draw</th>
+                            <th class="p-3 rounded-tr-lg">Notes</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100">
+                        <tr><td class="p-3 font-medium">Drill</td><td class="p-3 text-slate-600">120W</td><td class="p-3 text-slate-600">Mines ore veins automatically</td></tr>
+                        <tr><td class="p-3 font-medium">Sprinkler</td><td class="p-3 text-slate-600">40W</td><td class="p-3 text-slate-600">Covers 2×4 area (8 farm plots)</td></tr>
+                        <tr><td class="p-3 font-medium">Transport Drone</td><td class="p-3 text-slate-600">300W</td><td class="p-3 text-slate-600">Moves resources between remote drills and base</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Recommended Starter Power Setup</h2>
+            <p class="text-slate-600 mb-4">For a small automated farm with one drill, use this layout:</p>
+            <ul class="list-disc list-inside text-slate-600 space-y-2">
+                <li>3× Solar Panels (210W peak)</li>
+                <li>1× Battery (stores daytime power for night)</li>
+                <li>1× Drill on renewable ore vein (120W)</li>
+                <li>2× Sprinklers (80W total)</li>
+            </ul>
+            <div class="bg-amber-50 border-l-4 border-amber-400 p-4 rounded-r-lg mt-4">
+                <p class="text-amber-800 text-sm"><strong>Tip:</strong> Solar panels only work during the day. Always pair them with batteries if you want machines to run at night.</p>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Fuel Efficiency: Wax vs Wood</h2>
+            <p class="text-slate-600 mb-4">Basic Generators can burn wood or wax briquettes. Wax briquettes are far more efficient.</p>
+            <ul class="list-disc list-inside text-slate-600 space-y-2">
+                <li><strong>Wax Briquette:</strong> Made from beeswax + cotton fiber. About 4× more fuel-efficient than wood.</li>
+                <li><strong>Wood:</strong> Easy to get early, but burns fast. Use only as a backup.</li>
+                <li><strong>Fuel Cap:</strong> Generators have a max fuel limit. Overfilling wastes fuel. For example, 16 wood or 3 wax briquettes ≈ 12 minutes.</li>
+            </ul>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Common Power Mistakes</h2>
+            <ul class="list-disc list-inside text-slate-600 space-y-2">
+                <li><strong>Multiple small grids:</strong> Keep one unified grid instead of isolated networks. It's easier to manage and debug.</li>
+                <li><strong>No battery backup:</strong> Machines stop at night if you only use solar.</li>
+                <li><strong>Overloading generators:</strong> Add up your total power draw and make sure generation exceeds it.</li>
+                <li><strong>Ignoring fuel caps:</strong> Don't stuff generators with fuel beyond their limit.</li>
+            </ul>
+        </div>
+
+        <div class="bg-emerald-50 border-l-4 border-emerald-500 p-4 rounded-r-lg">
+            <h3 class="font-semibold text-emerald-800 mb-2">Next Step: Automation</h3>
+            <p class="text-emerald-700 text-sm">Once your power grid is stable, add transport drones to move ore from remote drills back to your base. This is the key to scaling up without constant manual travel.
+            </p>
+        </div>
+    </main>
+
+    <footer class="bg-slate-900 text-slate-300 py-8 mt-12">
+        <div class="max-w-4xl mx-auto px-4 text-center text-sm">
+            <p>&copy; 2026 Solarpunk Guide. Unofficial fan site.</p>
+            <p class="mt-2"><a href="index.html" class="text-emerald-400 hover:text-emerald-300">← Back to main guide</a></p>
+        </div>
+    </footer>
+</body>
+</html>

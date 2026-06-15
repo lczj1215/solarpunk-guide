@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://lczj1215.github.io/solarpunk-guide/</loc>
+    <lastmod>2026-06-15</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://lczj1215.github.io/solarpunk-guide/bug-fixes.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://lczj1215.github.io/solarpunk-guide/worth-it.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lczj1215.github.io/solarpunk-guide/electricity-guide.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lczj1215.github.io/solarpunk-guide/vs-dinkum.html</loc>
+    <lastmod>2026-06-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+</urlset>
